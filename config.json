@@ -1,0 +1,28 @@
+{
+  "api_keys": {
+    "openweathermap": "your_openweathermap_api_key_here",
+    "newsapi": "your_newsapi_key_here",
+    "exchangerate": "your_exchangerate_api_key_here"
+  },
+  "settings": {
+    "default_language": "en-in",
+    "speech_rate": 180,
+    "wake_word": "jarvis",
+    "music_folder": "C:\\Music",
+    "default_city": "Delhi",
+    "voice_timeout": 5,
+    "phrase_time_limit": 10
+  },
+  "features": {
+    "enable_wake_word": true,
+    "enable_logging": true,
+    "enable_battery_alerts": true,
+    "auto_empty_recycle_bin": false
+  },
+  "shortcuts": {
+    "youtube": "https://youtube.com",
+    "google": "https://google.com",
+    "gmail": "https://gmail.com",
+    "github": "https://github.com"
+  }
+}
